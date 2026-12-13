@@ -1,0 +1,60 @@
+{
+  "tables_extracted": 1,
+  "cells_extracted": 9,
+  "sample_cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "raw": "Revenue",
+      "numeric": "None"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "raw": "$1,050.00",
+      "numeric": "1050.0"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "raw": "$1,250.50",
+      "numeric": "1250.5"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "raw": "Net Income",
+      "numeric": "None"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "raw": "-42.75",
+      "numeric": "-42.75"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "raw": "$112.25",
+      "numeric": "112.25"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "raw": "Cash",
+      "numeric": "None"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "raw": "$280.00",
+      "numeric": "280.0"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "raw": "$310.00",
+      "numeric": "310.0"
+    }
+  ]
+}

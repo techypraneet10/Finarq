@@ -1,0 +1,546 @@
+{
+  "dataset_version": "financial_multimodal_eval_v1",
+  "total_cases": 60,
+  "cases": [
+    {
+      "case_id": "mm-native_text-001",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 1: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-002",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 2: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-003",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 3: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-004",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 4: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-005",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 5: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-006",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 6: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-007",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 7: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-008",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 8: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-009",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 9: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-native_text-010",
+      "category": "native_text",
+      "expected_modality": "text",
+      "query": "[native_text] Query 10: Summarize the liquidity disclosure.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-011",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 1: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-012",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 2: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-013",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 3: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-014",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 4: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-015",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 5: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-016",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 6: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-017",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 7: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-018",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 8: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-019",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 9: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-scanned_ocr-020",
+      "category": "scanned_ocr",
+      "expected_modality": "text",
+      "query": "[scanned_ocr] Query 10: What is the cash balance on the scanned statement?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-021",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 1: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-022",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 2: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-023",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 3: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-024",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 4: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-025",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 5: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-026",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 6: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-027",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 7: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-028",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 8: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-029",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 9: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-030",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 10: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-031",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 11: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-032",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 12: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-033",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 13: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-034",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 14: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-complex_table-035",
+      "category": "complex_table",
+      "expected_modality": "table",
+      "query": "[complex_table] Query 15: Extract net income from the consolidated financial table.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-036",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 1: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-037",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 2: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-038",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 3: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-039",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 4: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-040",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 5: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-041",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 6: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-042",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 7: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-043",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 8: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-044",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 9: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-chart_figure-045",
+      "category": "chart_figure",
+      "expected_modality": "chart",
+      "query": "[chart_figure] Query 10: What does the revenue trend bar chart show?",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-046",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 1: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-047",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 2: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-048",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 3: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-049",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 4: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-050",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 5: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-051",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 6: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-052",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 7: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-053",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 8: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-054",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 9: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-cross_modal-055",
+      "category": "cross_modal",
+      "expected_modality": "table+chart",
+      "query": "[cross_modal] Query 10: Compare FY2024 revenue table and annual report bar chart trend.",
+      "expected_behavior": "answerable",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-ambiguity_conflict-056",
+      "category": "ambiguity_conflict",
+      "expected_modality": "text+table",
+      "query": "[ambiguity_conflict] Query 1: What is the conflicting or missing Q4 figure?",
+      "expected_behavior": "abstain",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-ambiguity_conflict-057",
+      "category": "ambiguity_conflict",
+      "expected_modality": "text+table",
+      "query": "[ambiguity_conflict] Query 2: What is the conflicting or missing Q4 figure?",
+      "expected_behavior": "abstain",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-ambiguity_conflict-058",
+      "category": "ambiguity_conflict",
+      "expected_modality": "text+table",
+      "query": "[ambiguity_conflict] Query 3: What is the conflicting or missing Q4 figure?",
+      "expected_behavior": "abstain",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-ambiguity_conflict-059",
+      "category": "ambiguity_conflict",
+      "expected_modality": "text+table",
+      "query": "[ambiguity_conflict] Query 4: What is the conflicting or missing Q4 figure?",
+      "expected_behavior": "abstain",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mm-ambiguity_conflict-060",
+      "category": "ambiguity_conflict",
+      "expected_modality": "text+table",
+      "query": "[ambiguity_conflict] Query 5: What is the conflicting or missing Q4 figure?",
+      "expected_behavior": "abstain",
+      "fixture_origin": "controlled_synthetic_v1",
+      "provider_mode": "deterministic_fixture"
+    }
+  ]
+}

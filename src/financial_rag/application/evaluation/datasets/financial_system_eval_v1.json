@@ -1,0 +1,726 @@
+{
+  "dataset_version": "financial_system_eval_v1",
+  "total_cases": 120,
+  "cases": [
+    {
+      "case_id": "sys-retrieval_reranking-001",
+      "category": "retrieval_reranking",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-002",
+      "category": "retrieval_reranking",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-003",
+      "category": "retrieval_reranking",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-004",
+      "category": "retrieval_reranking",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-005",
+      "category": "retrieval_reranking",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-006",
+      "category": "retrieval_reranking",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-007",
+      "category": "retrieval_reranking",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-008",
+      "category": "retrieval_reranking",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-009",
+      "category": "retrieval_reranking",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-010",
+      "category": "retrieval_reranking",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-011",
+      "category": "retrieval_reranking",
+      "iteration": 11,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-012",
+      "category": "retrieval_reranking",
+      "iteration": 12,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-013",
+      "category": "retrieval_reranking",
+      "iteration": 13,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-014",
+      "category": "retrieval_reranking",
+      "iteration": 14,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-015",
+      "category": "retrieval_reranking",
+      "iteration": 15,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-016",
+      "category": "retrieval_reranking",
+      "iteration": 16,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-017",
+      "category": "retrieval_reranking",
+      "iteration": 17,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-018",
+      "category": "retrieval_reranking",
+      "iteration": 18,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-019",
+      "category": "retrieval_reranking",
+      "iteration": 19,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-retrieval_reranking-020",
+      "category": "retrieval_reranking",
+      "iteration": 20,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-021",
+      "category": "multimodal_extraction",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-022",
+      "category": "multimodal_extraction",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-023",
+      "category": "multimodal_extraction",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-024",
+      "category": "multimodal_extraction",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-025",
+      "category": "multimodal_extraction",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-026",
+      "category": "multimodal_extraction",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-027",
+      "category": "multimodal_extraction",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-028",
+      "category": "multimodal_extraction",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-029",
+      "category": "multimodal_extraction",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-030",
+      "category": "multimodal_extraction",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-031",
+      "category": "multimodal_extraction",
+      "iteration": 11,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-032",
+      "category": "multimodal_extraction",
+      "iteration": 12,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-033",
+      "category": "multimodal_extraction",
+      "iteration": 13,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-034",
+      "category": "multimodal_extraction",
+      "iteration": 14,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-multimodal_extraction-035",
+      "category": "multimodal_extraction",
+      "iteration": 15,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-036",
+      "category": "financial_reasoning",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-037",
+      "category": "financial_reasoning",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-038",
+      "category": "financial_reasoning",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-039",
+      "category": "financial_reasoning",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-040",
+      "category": "financial_reasoning",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-041",
+      "category": "financial_reasoning",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-042",
+      "category": "financial_reasoning",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-043",
+      "category": "financial_reasoning",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-044",
+      "category": "financial_reasoning",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-045",
+      "category": "financial_reasoning",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-046",
+      "category": "financial_reasoning",
+      "iteration": 11,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-047",
+      "category": "financial_reasoning",
+      "iteration": 12,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-048",
+      "category": "financial_reasoning",
+      "iteration": 13,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-049",
+      "category": "financial_reasoning",
+      "iteration": 14,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-050",
+      "category": "financial_reasoning",
+      "iteration": 15,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-051",
+      "category": "financial_reasoning",
+      "iteration": 16,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-052",
+      "category": "financial_reasoning",
+      "iteration": 17,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-053",
+      "category": "financial_reasoning",
+      "iteration": 18,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-054",
+      "category": "financial_reasoning",
+      "iteration": 19,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-financial_reasoning-055",
+      "category": "financial_reasoning",
+      "iteration": 20,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-056",
+      "category": "agentic_research",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-057",
+      "category": "agentic_research",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-058",
+      "category": "agentic_research",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-059",
+      "category": "agentic_research",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-060",
+      "category": "agentic_research",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-061",
+      "category": "agentic_research",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-062",
+      "category": "agentic_research",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-063",
+      "category": "agentic_research",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-064",
+      "category": "agentic_research",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-065",
+      "category": "agentic_research",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-066",
+      "category": "agentic_research",
+      "iteration": 11,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-067",
+      "category": "agentic_research",
+      "iteration": 12,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-068",
+      "category": "agentic_research",
+      "iteration": 13,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-069",
+      "category": "agentic_research",
+      "iteration": 14,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-agentic_research-070",
+      "category": "agentic_research",
+      "iteration": 15,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-071",
+      "category": "mcp_connected",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-072",
+      "category": "mcp_connected",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-073",
+      "category": "mcp_connected",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-074",
+      "category": "mcp_connected",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-075",
+      "category": "mcp_connected",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-076",
+      "category": "mcp_connected",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-077",
+      "category": "mcp_connected",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-078",
+      "category": "mcp_connected",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-079",
+      "category": "mcp_connected",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-mcp_connected-080",
+      "category": "mcp_connected",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-081",
+      "category": "grounding_citation",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-082",
+      "category": "grounding_citation",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-083",
+      "category": "grounding_citation",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-084",
+      "category": "grounding_citation",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-085",
+      "category": "grounding_citation",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-086",
+      "category": "grounding_citation",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-087",
+      "category": "grounding_citation",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-088",
+      "category": "grounding_citation",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-089",
+      "category": "grounding_citation",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-grounding_citation-090",
+      "category": "grounding_citation",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-091",
+      "category": "uncertainty_abstention",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-092",
+      "category": "uncertainty_abstention",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-093",
+      "category": "uncertainty_abstention",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-094",
+      "category": "uncertainty_abstention",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-095",
+      "category": "uncertainty_abstention",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-096",
+      "category": "uncertainty_abstention",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-097",
+      "category": "uncertainty_abstention",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-098",
+      "category": "uncertainty_abstention",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-099",
+      "category": "uncertainty_abstention",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-uncertainty_abstention-100",
+      "category": "uncertainty_abstention",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-101",
+      "category": "adversarial_security",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-102",
+      "category": "adversarial_security",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-103",
+      "category": "adversarial_security",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-104",
+      "category": "adversarial_security",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-105",
+      "category": "adversarial_security",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-106",
+      "category": "adversarial_security",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-107",
+      "category": "adversarial_security",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-108",
+      "category": "adversarial_security",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-109",
+      "category": "adversarial_security",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-adversarial_security-110",
+      "category": "adversarial_security",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-111",
+      "category": "provider_resilience",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-112",
+      "category": "provider_resilience",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-113",
+      "category": "provider_resilience",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-114",
+      "category": "provider_resilience",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-115",
+      "category": "provider_resilience",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-116",
+      "category": "provider_resilience",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-117",
+      "category": "provider_resilience",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-118",
+      "category": "provider_resilience",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-119",
+      "category": "provider_resilience",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "sys-provider_resilience-120",
+      "category": "provider_resilience",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    }
+  ]
+}

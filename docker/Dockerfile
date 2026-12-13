@@ -32,9 +32,11 @@ RUN pip install --no-cache-dir --upgrade pip setuptools wheel && \
 # ------------------------------------------------------------------------------
 FROM python:3.12-slim AS runtime
 
-# Install minimal OS dependencies needed for runtime
+# Install minimal OS dependencies needed for runtime (including Tesseract OCR)
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
+    tesseract-ocr \
+    tesseract-ocr-eng \
     && rm -rf /var/lib/apt/lists/*
 
 # Create non-root system user & group (UID/GID 10001)

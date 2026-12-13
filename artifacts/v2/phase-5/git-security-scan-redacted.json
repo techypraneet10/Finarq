@@ -1,0 +1,9 @@
+{
+  "commits_with_tenant_storage_count": 1,
+  "sample_tenant_commits": [
+    "5189c407e6be"
+  ],
+  "unique_tenant_paths_in_history": 632,
+  "commits_with_dotenv": [],
+  "commits_with_keys_or_tfstate": []
+}

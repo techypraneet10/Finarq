@@ -12,7 +12,7 @@ export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 export const Card: React.FC<CardProps> = ({
-  variant = 'glass',
+  variant = 'solid',
   children,
   header,
   footer,
@@ -24,33 +24,32 @@ export const Card: React.FC<CardProps> = ({
   ...props
 }) => {
   const variantStyles = {
-    glass: 'glass-card',
-    metallic: 'metallic-card rounded-xl',
-    solid: 'bg-carbon-900 border border-carbon-600 rounded-xl shadow-lg',
-    subtle: 'bg-carbon-900/50 border border-carbon-600/70 rounded-xl',
+    glass: 'bg-obsidian-surface border border-obsidian-border-subtle rounded-xl',
+    metallic: 'bg-obsidian-surface-2 border border-obsidian-border rounded-xl',
+    solid: 'bg-obsidian-surface border border-obsidian-border-subtle rounded-xl',
+    subtle: 'bg-obsidian-surface-2/60 border border-obsidian-border-subtle rounded-xl',
   };
 
   return (
     <div className={`${variantStyles[variant]} overflow-hidden ${className}`} {...props}>
       {(header || title || subtitle || actions || badge) && (
-        <div className="px-4 py-3 border-b border-carbon-600/80 flex items-center justify-between gap-3">
+        <div className="px-4 py-3 border-b border-obsidian-border-subtle flex items-center justify-between gap-3">
           {header ? (
             header
           ) : (
             <div className="flex flex-col min-w-0">
               <div className="flex items-center gap-2">
-                {title && <h3 className="text-sm font-semibold text-carbon-100 truncate">{title}</h3>}
+                {title && <h3 className="text-sm font-semibold text-obsidian-text truncate">{title}</h3>}
                 {badge}
               </div>
-              {subtitle && <p className="text-[11px] text-carbon-400 truncate mt-0.5">{subtitle}</p>}
+              {subtitle && <p className="text-[11px] text-obsidian-muted truncate mt-0.5">{subtitle}</p>}
             </div>
           )}
           {actions && <div className="flex items-center gap-2 shrink-0">{actions}</div>}
         </div>
       )}
       <div className="p-4">{children}</div>
-      {footer && <div className="px-4 py-3 bg-carbon-950/50 border-t border-carbon-600/80">{footer}</div>}
+      {footer && <div className="px-4 py-3 bg-obsidian-surface-2/50 border-t border-obsidian-border-subtle">{footer}</div>}
     </div>
   );
 };
-

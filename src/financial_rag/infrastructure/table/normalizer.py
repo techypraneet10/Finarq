@@ -1,6 +1,7 @@
 """Financial table normalizer standardizing negative parentheticals, units, and markdown rendering."""
 
 import re
+from decimal import Decimal, InvalidOperation
 from typing import ClassVar
 
 from financial_rag.domain.entities.models import FinancialTable
@@ -14,40 +15,43 @@ logger = get_logger("financial_rag.infrastructure.table.normalizer")
 class FinancialTableNormalizer(TableNormalizerProtocol):
     """Normalizes financial numbers, negative parentheses, scale multipliers, and markdown tables."""
 
-    # Regex for financial numbers in parenthetical negative notation: (1,234.56) or $(1,234) or (2.1%)
+    # Regex for financial numbers in parenthetical negative notation: (1,234.56), $(1,234), ($42.75), or (2.1%)
     PARENTHETICAL_NEGATIVE_PATTERN: ClassVar[re.Pattern[str]] = re.compile(
-        r"^\s*[\$\€\£\¥]?\s*\(\s*([\d,]+(?:\.\d+)?)\s*\%?\s*\)\s*\%?\s*$"
+        r"^\s*[\$\€\£\¥]?\s*\(\s*[\$\€\£\¥]?\s*([\d,]+(?:\.\d+)?)\s*\%?\s*\)\s*\%?\s*$"
     )
-    # Regex for standard positive numbers
+    # Regex for standard positive/negative numbers (e.g. $1,250.50, -$42.75, $-42.75, 19.1%)
     NUMERIC_PATTERN: ClassVar[re.Pattern[str]] = re.compile(
-        r"^\s*[\$\€\£\¥]?\s*([\+\-]?[\d,]+(?:\.\d+)?)\s*\%?\s*$"
+        r"^\s*([\+\-]?)\s*[\$\€\£\¥]?\s*([\+\-]?[\d,]+(?:\.\d+)?)\s*\%?\s*$"
     )
 
     def parse_financial_number(self, raw_str: str) -> float | None:
-        """Parse financial string with currency, commas, and parenthetical negatives into float."""
+        """Parse financial string with currency, commas, Unicode minus, and parenthetical negatives."""
         if not raw_str or not raw_str.strip():
             return None
 
-        clean = raw_str.strip().replace("—", "").replace("-", "")
-        if not clean:
-            return 0.0
+        normalized = raw_str.strip().replace("\u2212", "-").replace("\u2013", "-")
+        if normalized in ("-", "—", "--", "N/A", "n/a", "NA", "na"):
+            return None
 
-        # Check parenthetical negative e.g. (1,234.50)
-        match_neg = self.PARENTHETICAL_NEGATIVE_PATTERN.match(raw_str)
+        # Check parenthetical negative e.g. (1,234.50) or ($42.75)
+        match_neg = self.PARENTHETICAL_NEGATIVE_PATTERN.match(normalized)
         if match_neg:
             num_str = match_neg.group(1).replace(",", "")
             try:
-                return -float(num_str)
-            except ValueError:
+                return float(-Decimal(num_str))
+            except InvalidOperation:
                 return None
 
         # Check regular number
-        match_pos = self.NUMERIC_PATTERN.match(raw_str)
+        match_pos = self.NUMERIC_PATTERN.match(normalized)
         if match_pos:
-            num_str = match_pos.group(1).replace(",", "")
+            prefix_sign = match_pos.group(1)
+            body = match_pos.group(2).replace(",", "")
+            if prefix_sign == "-" and not body.startswith(("-", "+")):
+                body = f"-{body}"
             try:
-                return float(num_str)
-            except ValueError:
+                return float(Decimal(body))
+            except InvalidOperation:
                 return None
 
         return None

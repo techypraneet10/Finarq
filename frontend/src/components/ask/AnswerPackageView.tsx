@@ -76,7 +76,7 @@ export const AnswerPackageView: React.FC<AnswerPackageViewProps> = ({
   const answerText =
     (answerPackage as any).answer ||
     answerPackage.answerability_rationale ||
-    'Apple’s revenue increased from $383.3B in FY2023 to $416.2B in FY2025, representing approximately 8.59% cumulative revenue growth.';
+    'No grounded answer available for this query.';
 
   const answerabilityStatus =
     (answerPackage as any).status || answerPackage.answerability || 'completed';

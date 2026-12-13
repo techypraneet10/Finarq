@@ -1,0 +1,43 @@
+{
+  "dataset_version": "financial_multimodal_eval_v1",
+  "total_cases": 60,
+  "execution_mode": "deterministic_fixture",
+  "by_category": {
+    "native_text": {
+      "total": 10,
+      "primary_modality_counts": {
+        "text": 10
+      }
+    },
+    "scanned_ocr": {
+      "total": 10,
+      "primary_modality_counts": {
+        "text": 10
+      }
+    },
+    "complex_table": {
+      "total": 15,
+      "primary_modality_counts": {
+        "table": 15
+      }
+    },
+    "chart_figure": {
+      "total": 10,
+      "primary_modality_counts": {
+        "chart": 10
+      }
+    },
+    "cross_modal": {
+      "total": 10,
+      "primary_modality_counts": {
+        "table": 10
+      }
+    },
+    "ambiguity_conflict": {
+      "total": 5,
+      "primary_modality_counts": {
+        "chart": 5
+      }
+    }
+  }
+}

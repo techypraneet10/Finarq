@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { DocumentPageResponse, LayoutBlockResponse } from '../../api/types';
 import { api } from '../../api/client';
-import { ChevronLeft, ChevronRight, Layers, Table as TableIcon, FileText, Download } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Layers, Table as TableIcon, FileText, Download, Image as ImageIcon, LayoutGrid } from 'lucide-react';
 import { Button } from '../../design-system/Button';
 import { BoundingBoxOverlay } from './BoundingBoxOverlay';
 import { FinancialTableViewer } from './FinancialTableViewer';
@@ -22,7 +22,20 @@ export const DocumentViewer: React.FC<DocumentViewerProps> = ({
   const [selectedBlock, setSelectedBlock] = useState<LayoutBlockResponse | null>(null);
   const [showOverlay, setShowOverlay] = useState<boolean>(true);
   const [loading, setLoading] = useState<boolean>(true);
-  const [viewMode, setViewMode] = useState<'text' | 'tables' | 'pdf'>('text');
+  const [viewMode, setViewMode] = useState<'text' | 'tables' | 'regions' | 'image' | 'pdf'>('text');
+  const [regions, setRegions] = useState<any[]>([]);
+  const [regionsLoading, setRegionsLoading] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (viewMode === 'regions') {
+      setRegionsLoading(true);
+      api
+        .getDocumentRegions(documentId, currentPageNum)
+        .then((res) => setRegions(res.regions || []))
+        .catch(() => setRegions([]))
+        .finally(() => setRegionsLoading(false));
+    }
+  }, [documentId, currentPageNum, viewMode]);
 
   useEffect(() => {
     const fetchPages = async () => {
@@ -130,6 +143,26 @@ export const DocumentViewer: React.FC<DocumentViewerProps> = ({
             >
               <TableIcon className="w-3.5 h-3.5" />
               <span>Tables ({currentPage?.tables?.length || 0})</span>
+            </button>
+            <button
+              onClick={() => setViewMode('regions')}
+              className={`px-2.5 py-1 rounded font-medium flex items-center gap-1 transition-colors ${
+                viewMode === 'regions' ? 'bg-slate-800 text-emerald-400' : 'text-slate-400 hover:text-slate-200'
+              }`}
+              data-testid="tab-multimodal-regions"
+            >
+              <LayoutGrid className="w-3.5 h-3.5" />
+              <span>Regions</span>
+            </button>
+            <button
+              onClick={() => setViewMode('image')}
+              className={`px-2.5 py-1 rounded font-medium flex items-center gap-1 transition-colors ${
+                viewMode === 'image' ? 'bg-slate-800 text-emerald-400' : 'text-slate-400 hover:text-slate-200'
+              }`}
+              data-testid="tab-page-image"
+            >
+              <ImageIcon className="w-3.5 h-3.5" />
+              <span>Page Image</span>
             </button>
             <button
               onClick={() => setViewMode('pdf')}
@@ -253,6 +286,51 @@ export const DocumentViewer: React.FC<DocumentViewerProps> = ({
               No structured financial tables detected on page {currentPageNum}.
             </div>
           )}
+        </div>
+      )}
+
+      {/* Multimodal Regions Tab View */}
+      {viewMode === 'regions' && (
+        <div className="flex flex-col gap-3" data-testid="multimodal-regions-panel">
+          {regionsLoading ? (
+            <div className="py-10 text-center text-xs text-obsidian-muted">Loading multimodal regions...</div>
+          ) : regions.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {regions.map((r: any, idx: number) => (
+                <div
+                  key={r.region_id || idx}
+                  className="p-3.5 rounded-xl bg-obsidian-surface border border-obsidian-border-subtle flex flex-col gap-2 text-xs"
+                >
+                  <div className="flex items-center justify-between">
+                    <Badge variant="outline" size="xs">
+                      {r.block_type || r.modality || 'REGION'}
+                    </Badge>
+                    <span className="font-mono text-[11px] text-obsidian-muted">
+                      Page {r.page_number || currentPageNum}
+                    </span>
+                  </div>
+                  <p className="font-mono text-obsidian-text whitespace-pre-wrap text-[11px] max-h-40 overflow-y-auto">
+                    {r.content || r.text || '—'}
+                  </p>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="text-center py-12 text-obsidian-muted text-sm border border-dashed border-obsidian-border rounded-xl">
+              No multimodal regions returned for page {currentPageNum}.
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Page Raster Image Tab View */}
+      {viewMode === 'image' && (
+        <div className="rounded-2xl overflow-hidden border border-obsidian-border bg-obsidian-surface p-4 flex justify-center">
+          <img
+            src={api.getDocumentPageImageUrl(documentId, currentPageNum)}
+            alt={`Document page ${currentPageNum}`}
+            className="max-h-[750px] w-auto rounded-lg border border-obsidian-border-subtle"
+          />
         </div>
       )}
 

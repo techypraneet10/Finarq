@@ -4,6 +4,7 @@ import pytest
 from scripts.load_test import run_load_test
 
 
+@pytest.mark.performance
 @pytest.mark.asyncio
 async def test_high_concurrency_in_memory() -> None:
     """Verify system sustains concurrent requests with zero errors and bounded latency."""

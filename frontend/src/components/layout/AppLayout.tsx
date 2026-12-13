@@ -22,10 +22,10 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
   onNavigateToDocument,
 }) => {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
   const { notification, clearNotification } = useWorkspace();
 
-  // Listen for Ctrl+K / Cmd+K
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
@@ -38,23 +38,24 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
   }, []);
 
   return (
-    <div className="flex min-h-screen bg-carbon-950 text-carbon-100 font-sans selection:bg-lime-400 selection:text-black">
-      {/* Persistent Sidebar */}
+    <div className="flex min-h-screen bg-obsidian-bg text-obsidian-text font-sans">
       <Sidebar
         activeTab={activeTab}
         onSelectTab={onSelectTab}
         collapsed={sidebarCollapsed}
         onToggleCollapse={() => setSidebarCollapsed(!sidebarCollapsed)}
+        mobileOpen={mobileSidebarOpen}
+        onCloseMobile={() => setMobileSidebarOpen(false)}
       />
 
-      {/* Main Workspace Area */}
-      <div className="flex-1 flex flex-col min-w-0 bg-carbon-950">
+      <div className="flex-1 flex flex-col min-w-0 bg-obsidian-bg">
         <Header
+          activeTab={activeTab}
           onOpenUpload={onOpenUpload}
           onGlobalSearch={() => setIsCommandPaletteOpen(true)}
+          onOpenMobileMenu={() => setMobileSidebarOpen(true)}
         />
 
-        {/* Global Alert Notification */}
         {notification && (
           <div className="px-6 pt-3">
             <Alert
@@ -72,16 +73,13 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
           </div>
         )}
 
-        {/* Dynamic Workspace View Container */}
-        <main className="flex-1 p-5 md:p-6 overflow-y-auto max-w-[1600px] w-full mx-auto">
+        <main className="flex-1 p-4 md:p-6 overflow-y-auto max-w-[1600px] w-full mx-auto">
           {children}
         </main>
       </div>
 
-      {/* Slide-In Evidence & Citation Inspector Drawer */}
       <EvidenceDrawer onNavigateToDocument={onNavigateToDocument} />
 
-      {/* Global Command Palette Modal (Ctrl+K) */}
       <CommandPalette
         isOpen={isCommandPaletteOpen}
         onClose={() => setIsCommandPaletteOpen(false)}

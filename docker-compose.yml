@@ -61,10 +61,10 @@ services:
       - REDIS_HOST=redis
       - REDIS_PORT=6379
       - STORAGE_ADAPTER=s3
-      - STORAGE_ENDPOINT_URL=http://minio:9000
+      - STORAGE_ENDPOINT_URL=http://rustfs:9000
       - STORAGE_BUCKET_DOCUMENTS=financial-documents
-      - STORAGE_ACCESS_KEY=minioadmin
-      - STORAGE_SECRET_KEY=minioadmin
+      - STORAGE_ACCESS_KEY=${STORAGE_ACCESS_KEY:-rustfsadmin}
+      - STORAGE_SECRET_KEY=${STORAGE_SECRET_KEY:-rustfsadmin}
       - QDRANT_HOST=qdrant
       - QDRANT_PORT=6333
       - LLM_PROVIDER=mock
@@ -74,8 +74,10 @@ services:
         condition: service_healthy
       qdrant:
         condition: service_healthy
-      minio:
+      rustfs:
         condition: service_healthy
+      rustfs-init-buckets:
+        condition: service_completed_successfully
       redis:
         condition: service_healthy
       migration:
@@ -112,10 +114,10 @@ services:
       - REDIS_HOST=redis
       - REDIS_PORT=6379
       - STORAGE_ADAPTER=s3
-      - STORAGE_ENDPOINT_URL=http://minio:9000
+      - STORAGE_ENDPOINT_URL=http://rustfs:9000
       - STORAGE_BUCKET_DOCUMENTS=financial-documents
-      - STORAGE_ACCESS_KEY=minioadmin
-      - STORAGE_SECRET_KEY=minioadmin
+      - STORAGE_ACCESS_KEY=${STORAGE_ACCESS_KEY:-rustfsadmin}
+      - STORAGE_SECRET_KEY=${STORAGE_SECRET_KEY:-rustfsadmin}
       - QDRANT_HOST=qdrant
       - QDRANT_PORT=6333
       - LLM_PROVIDER=mock
@@ -127,8 +129,10 @@ services:
         condition: service_healthy
       qdrant:
         condition: service_healthy
-      minio:
+      rustfs:
         condition: service_healthy
+      rustfs-init-buckets:
+        condition: service_completed_successfully
       migration:
         condition: service_completed_successfully
     restart: unless-stopped
@@ -179,42 +183,65 @@ services:
       - financial-rag-network
 
   # ----------------------------------------------------------------------------
-  # 6. MinIO S3-Compatible Object Storage & Bucket Initializer
+  # 6. RustFS S3-Compatible Object Storage & Bucket Initializer
   # ----------------------------------------------------------------------------
-  minio:
-    image: minio/minio:RELEASE.2024-03-30T09-41-56Z
-    container_name: financial-rag-minio
+  rustfs:
+    image: rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c
+    container_name: financial-rag-rustfs
     ports:
       - "9000:9000"
       - "9001:9001"
     environment:
-      MINIO_ROOT_USER: ${STORAGE_ACCESS_KEY:-minioadmin}
-      MINIO_ROOT_PASSWORD: ${STORAGE_SECRET_KEY:-minioadmin}
-    command: server /data --console-address ":9001"
+      RUSTFS_VOLUMES: /data
+      RUSTFS_ADDRESS: 0.0.0.0:9000
+      RUSTFS_CONSOLE_ADDRESS: 0.0.0.0:9001
+      RUSTFS_CONSOLE_ENABLE: "true"
+      RUSTFS_ACCESS_KEY: ${STORAGE_ACCESS_KEY:-rustfsadmin}
+      RUSTFS_SECRET_KEY: ${STORAGE_SECRET_KEY:-rustfsadmin}
     volumes:
-      - minio_data:/data
+      - rustfs_data:/data
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:9000/health/ready || exit 1"]
       interval: 10s
       timeout: 5s
       retries: 5
+      start_period: 15s
     restart: unless-stopped
     networks:
       - financial-rag-network
 
-  minio-init-buckets:
-    image: minio/mc:RELEASE.2024-03-30T15-29-52Z
-    container_name: financial-rag-minio-init
+  rustfs-init-buckets:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: financial-rag-rustfs-init
     depends_on:
-      minio:
+      rustfs:
         condition: service_healthy
-    entrypoint: >
-      /bin/sh -c "
-      /usr/bin/mc alias set local http://minio:9000 minioadmin minioadmin;
-      /usr/bin/mc mb --ignore-existing local/financial-documents;
-      /usr/bin/mc anonymous set download local/financial-documents;
-      exit 0;
-      "
+    entrypoint: ["python", "-c"]
+    command:
+      - |
+        import os, boto3
+        from botocore.config import Config
+        from botocore.exceptions import ClientError
+        client = boto3.client(
+            "s3",
+            endpoint_url="http://rustfs:9000",
+            aws_access_key_id=os.environ.get("STORAGE_ACCESS_KEY", "rustfsadmin"),
+            aws_secret_access_key=os.environ.get("STORAGE_SECRET_KEY", "rustfsadmin"),
+            region_name="us-east-1",
+            config=Config(signature_version="s3v4", s3={"addressing_style": "path"}),
+        )
+        bucket = os.environ.get("STORAGE_BUCKET_DOCUMENTS", "financial-documents")
+        try:
+            client.head_bucket(Bucket=bucket)
+        except ClientError:
+            client.create_bucket(Bucket=bucket)
+        print(f"RustFS bucket '{bucket}' ready.")
+    environment:
+      STORAGE_ACCESS_KEY: ${STORAGE_ACCESS_KEY:-rustfsadmin}
+      STORAGE_SECRET_KEY: ${STORAGE_SECRET_KEY:-rustfsadmin}
+      STORAGE_BUCKET_DOCUMENTS: ${STORAGE_BUCKET_DOCUMENTS:-financial-documents}
     networks:
       - financial-rag-network
     restart: "no"
@@ -234,6 +261,8 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+    networks:
+      - financial-rag-network
   # ----------------------------------------------------------------------------
   # 8. Financial RAG Frontend Intelligence Workspace (SPA)
   # ----------------------------------------------------------------------------
@@ -259,4 +288,5 @@ volumes:
   postgres_data:
   qdrant_data:
   minio_data:
+  rustfs_data:
   redis_data:

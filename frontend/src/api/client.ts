@@ -430,6 +430,116 @@ class ApiClient {
       return this.request<MetricsResponse>(`${API_BASE}/metrics`, {}, false);
     }
   }
+
+  public async getDocumentRegions(documentId: string, pageNumber?: number): Promise<{
+    document_id: string;
+    tenant_id: string;
+    regions: Array<{
+      region_id: string;
+      page_number: number;
+      block_type: string;
+      modality: string;
+      reading_order: number;
+      confidence: number;
+      content: string;
+      bounding_box: Record<string, number>;
+    }>;
+    charts: Array<{
+      chart_id: string;
+      region_id: string;
+      page_number: number;
+      chart_type: string;
+      title: string;
+      caption: string;
+      uncertainty_reason: string | null;
+    }>;
+  }> {
+    const query = pageNumber ? `?page_number=${pageNumber}` : '';
+    return this.request(`${API_BASE}/documents/${documentId}/regions${query}`);
+  }
+
+  public getDocumentPageImageUrl(documentId: string, pageNumber: number, dpi: number = 150): string {
+    return `${API_BASE}/documents/${documentId}/pages/${pageNumber}/image?dpi=${dpi}`;
+  }
+
+  public async createResearchSession(query: string, maxSteps: number = 12): Promise<any> {
+    return this.request(`${API_BASE}/research/sessions`, {
+      method: 'POST',
+      body: JSON.stringify({ query, max_steps: maxSteps }),
+    });
+  }
+
+  public async getResearchSession(sessionId: string): Promise<any> {
+    return this.request(`${API_BASE}/research/sessions/${sessionId}`);
+  }
+
+  public async cancelResearchSession(sessionId: string): Promise<any> {
+    return this.request(`${API_BASE}/research/sessions/${sessionId}/cancel`, {
+      method: 'POST',
+    });
+  }
+
+  public async listConnectors(): Promise<any> {
+    return this.request(`${API_BASE}/connectors`);
+  }
+
+  public async enableConnector(connectorId: string): Promise<any> {
+    return this.request(`${API_BASE}/connectors/${connectorId}/enable`, { method: 'POST' });
+  }
+
+  public async disableConnector(connectorId: string): Promise<any> {
+    return this.request(`${API_BASE}/connectors/${connectorId}/disable`, { method: 'POST' });
+  }
+
+  public async listLlmopsModels(): Promise<any> {
+    return this.request(`${API_BASE}/llmops/models`);
+  }
+
+  public async listPrompts(): Promise<any> {
+    return this.request(`${API_BASE}/llmops/prompts`);
+  }
+
+  public async getUsageSummary(): Promise<any> {
+    return this.request(`${API_BASE}/llmops/usage`);
+  }
+
+  public async getResearchGraph(sessionId: string): Promise<any> {
+    return this.request(`${API_BASE}/research/sessions/${sessionId}/graph`);
+  }
+
+  public async getConnectorAudit(): Promise<any> {
+    return this.request(`${API_BASE}/connectors/audit`);
+  }
+
+  public async activatePrompt(promptId: string, version: string): Promise<any> {
+    return this.request(`${API_BASE}/llmops/prompts/${promptId}/activate/${version}`, {
+      method: 'POST',
+    });
+  }
+
+  public async rollbackPrompt(promptId: string, version: string): Promise<any> {
+    return this.request(`${API_BASE}/llmops/prompts/${promptId}/rollback/${version}`, {
+      method: 'POST',
+    });
+  }
+
+  public async runQualityGates(metrics: Record<string, number>, thresholds: Record<string, number>): Promise<any> {
+    return this.request(`${API_BASE}/llmops/quality-gates`, {
+      method: 'POST',
+      body: JSON.stringify({ metrics, thresholds }),
+    });
+  }
+
+  public async submitLlmopsFeedback(sessionId: string, category: string, comment: string): Promise<any> {
+    return this.request(`${API_BASE}/llmops/feedback`, {
+      method: 'POST',
+      body: JSON.stringify({ session_id: sessionId, category, comment }),
+    });
+  }
+
+  public async listLlmopsFeedback(): Promise<any> {
+    return this.request(`${API_BASE}/llmops/feedback`);
+  }
 }
 
 export const api = new ApiClient();

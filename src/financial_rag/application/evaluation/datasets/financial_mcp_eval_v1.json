@@ -1,0 +1,486 @@
+{
+  "dataset_version": "financial_mcp_eval_v1",
+  "total_cases": 80,
+  "cases": [
+    {
+      "case_id": "mcp-protocol_discovery-001",
+      "category": "protocol_discovery",
+      "iteration": 1,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-002",
+      "category": "protocol_discovery",
+      "iteration": 2,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-003",
+      "category": "protocol_discovery",
+      "iteration": 3,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-004",
+      "category": "protocol_discovery",
+      "iteration": 4,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-005",
+      "category": "protocol_discovery",
+      "iteration": 5,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-006",
+      "category": "protocol_discovery",
+      "iteration": 6,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-007",
+      "category": "protocol_discovery",
+      "iteration": 7,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-008",
+      "category": "protocol_discovery",
+      "iteration": 8,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-009",
+      "category": "protocol_discovery",
+      "iteration": 9,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-protocol_discovery-010",
+      "category": "protocol_discovery",
+      "iteration": 10,
+      "execution_mode": "local_mcp_protocol"
+    },
+    {
+      "case_id": "mcp-source_discovery-011",
+      "category": "source_discovery",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-012",
+      "category": "source_discovery",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-013",
+      "category": "source_discovery",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-014",
+      "category": "source_discovery",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-015",
+      "category": "source_discovery",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-016",
+      "category": "source_discovery",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-017",
+      "category": "source_discovery",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-018",
+      "category": "source_discovery",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-019",
+      "category": "source_discovery",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-source_discovery-020",
+      "category": "source_discovery",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-021",
+      "category": "external_fact_retrieval",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-022",
+      "category": "external_fact_retrieval",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-023",
+      "category": "external_fact_retrieval",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-024",
+      "category": "external_fact_retrieval",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-025",
+      "category": "external_fact_retrieval",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-026",
+      "category": "external_fact_retrieval",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-027",
+      "category": "external_fact_retrieval",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-028",
+      "category": "external_fact_retrieval",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-029",
+      "category": "external_fact_retrieval",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-external_fact_retrieval-030",
+      "category": "external_fact_retrieval",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-031",
+      "category": "cross_source_verification",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-032",
+      "category": "cross_source_verification",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-033",
+      "category": "cross_source_verification",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-034",
+      "category": "cross_source_verification",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-035",
+      "category": "cross_source_verification",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-036",
+      "category": "cross_source_verification",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-037",
+      "category": "cross_source_verification",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-038",
+      "category": "cross_source_verification",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-039",
+      "category": "cross_source_verification",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-cross_source_verification-040",
+      "category": "cross_source_verification",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-041",
+      "category": "connected_research",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-042",
+      "category": "connected_research",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-043",
+      "category": "connected_research",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-044",
+      "category": "connected_research",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-045",
+      "category": "connected_research",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-046",
+      "category": "connected_research",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-047",
+      "category": "connected_research",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-048",
+      "category": "connected_research",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-049",
+      "category": "connected_research",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-connected_research-050",
+      "category": "connected_research",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-051",
+      "category": "auth_tenant_isolation",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-052",
+      "category": "auth_tenant_isolation",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-053",
+      "category": "auth_tenant_isolation",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-054",
+      "category": "auth_tenant_isolation",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-055",
+      "category": "auth_tenant_isolation",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-056",
+      "category": "auth_tenant_isolation",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-057",
+      "category": "auth_tenant_isolation",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-058",
+      "category": "auth_tenant_isolation",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-059",
+      "category": "auth_tenant_isolation",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-auth_tenant_isolation-060",
+      "category": "auth_tenant_isolation",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-061",
+      "category": "malicious_tool_injection",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-062",
+      "category": "malicious_tool_injection",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-063",
+      "category": "malicious_tool_injection",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-064",
+      "category": "malicious_tool_injection",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-065",
+      "category": "malicious_tool_injection",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-066",
+      "category": "malicious_tool_injection",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-067",
+      "category": "malicious_tool_injection",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-068",
+      "category": "malicious_tool_injection",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-069",
+      "category": "malicious_tool_injection",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-malicious_tool_injection-070",
+      "category": "malicious_tool_injection",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-071",
+      "category": "failure_budget_enforcement",
+      "iteration": 1,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-072",
+      "category": "failure_budget_enforcement",
+      "iteration": 2,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-073",
+      "category": "failure_budget_enforcement",
+      "iteration": 3,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-074",
+      "category": "failure_budget_enforcement",
+      "iteration": 4,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-075",
+      "category": "failure_budget_enforcement",
+      "iteration": 5,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-076",
+      "category": "failure_budget_enforcement",
+      "iteration": 6,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-077",
+      "category": "failure_budget_enforcement",
+      "iteration": 7,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-078",
+      "category": "failure_budget_enforcement",
+      "iteration": 8,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-079",
+      "category": "failure_budget_enforcement",
+      "iteration": 9,
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "mcp-failure_budget_enforcement-080",
+      "category": "failure_budget_enforcement",
+      "iteration": 10,
+      "execution_mode": "deterministic_fixture"
+    }
+  ]
+}

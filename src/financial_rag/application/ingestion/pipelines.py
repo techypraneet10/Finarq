@@ -1,10 +1,12 @@
 import time
 from collections.abc import Callable
 
-from financial_rag.common.types import DocumentType, IngestionStage
+from financial_rag.application.multimodal.chart_extractor import ChartExtractor
+from financial_rag.common.types import BlockType, DocumentType, IngestionStage
 from financial_rag.domain.entities.models import (
     DocumentChunk,
     DocumentPage,
+    LayoutBlock,
 )
 from financial_rag.domain.exceptions import IngestionPipelineError
 from financial_rag.domain.interfaces.chunker import ChunkerProtocol
@@ -20,6 +22,10 @@ from financial_rag.domain.interfaces.table import (
     TableNormalizerProtocol,
 )
 from financial_rag.domain.interfaces.vector_store import VectorStoreProtocol
+from financial_rag.infrastructure.layout import (
+    LayoutAnalyzerProtocol,
+    PyMuPDFLayoutAnalyzer,
+)
 from financial_rag.infrastructure.logging import get_logger
 from financial_rag.infrastructure.observability.metrics import metrics_registry
 from financial_rag.infrastructure.observability.tracer import tracer
@@ -41,6 +47,8 @@ class IngestionPipeline:
         embedding_provider: EmbeddingProviderProtocol,
         vector_store: VectorStoreProtocol,
         sparse_retriever: SparseRetrieverProtocol | None = None,
+        layout_analyzer: LayoutAnalyzerProtocol | None = None,
+        chart_extractor: ChartExtractor | None = None,
     ) -> None:
         self._parser = parser
         self._table_extractor = table_extractor
@@ -51,6 +59,8 @@ class IngestionPipeline:
         self._embedding_provider = embedding_provider
         self._vector_store = vector_store
         self._sparse_retriever = sparse_retriever
+        self._layout_analyzer: LayoutAnalyzerProtocol = layout_analyzer or PyMuPDFLayoutAnalyzer()
+        self._chart_extractor = chart_extractor or ChartExtractor()
 
     async def process_document(
         self,
@@ -93,6 +103,79 @@ class IngestionPipeline:
                     page.document_id = document_id
                     page.version_id = version_id
                     page.tenant_id = tenant_id
+
+                # Stage 1b: MULTIMODAL LAYOUT & CHART EXTRACTION
+                t_layout = time.perf_counter()
+                try:
+                    for page in pages:
+                        regions = self._layout_analyzer.analyze_page(
+                            pdf_bytes=content,
+                            page_number=page.page_number,
+                            tenant_id=tenant_id,
+                            document_id=document_id,
+                            version_id=version_id,
+                        )
+                        if regions:
+                            page.metadata["multimodal_regions"] = [
+                                {
+                                    "region_id": r.region_id,
+                                    "block_type": r.block_type.value,
+                                    "modality": r.modality.value,
+                                    "reading_order": r.reading_order,
+                                    "bbox": {
+                                        "x0": r.bounding_box.x0,
+                                        "y0": r.bounding_box.y0,
+                                        "x1": r.bounding_box.x1,
+                                        "y1": r.bounding_box.y1,
+                                        "page_width": r.bounding_box.page_width,
+                                        "page_height": r.bounding_box.page_height,
+                                    },
+                                    "content": r.normalized_content,
+                                }
+                                for r in regions
+                            ]
+                            if not page.blocks:
+                                page.blocks = [
+                                    LayoutBlock(
+                                        id=r.region_id,
+                                        page_number=r.page_number,
+                                        block_type=r.block_type,
+                                        content=r.normalized_content,
+                                        reading_order=r.reading_order,
+                                        bounding_box=r.bounding_box,
+                                        confidence=r.confidence,
+                                        source_method=r.extraction_method,
+                                    )
+                                    for r in regions
+                                    if r.block_type not in (BlockType.HEADER, BlockType.FOOTER)
+                                ]
+                        charts = self._chart_extractor.extract_charts_from_regions(
+                            pdf_bytes=content,
+                            regions=regions,
+                            page_number=page.page_number,
+                            document_id=document_id,
+                            version_id=version_id,
+                        )
+                        if charts:
+                            page.metadata["charts"] = [
+                                {
+                                    "chart_id": c.chart_id,
+                                    "region_id": c.region_id,
+                                    "chart_type": c.chart_type,
+                                    "title": c.title,
+                                    "caption": c.caption,
+                                    "uncertainty_reason": c.uncertainty_reason,
+                                }
+                                for c in charts
+                            ]
+                    metrics_registry.record_ingestion_stage(
+                        "layout_analysis", (time.perf_counter() - t_layout) * 1000.0, "success"
+                    )
+                except Exception as layout_ex:
+                    logger.warning(f"Non-fatal multimodal layout analysis fallback: {layout_ex}")
+                    metrics_registry.record_ingestion_stage(
+                        "layout_analysis", (time.perf_counter() - t_layout) * 1000.0, "fallback"
+                    )
 
                 # Stage 2: EXTRACTING_TABLES
                 current_stage = "EXTRACTING_TABLES"

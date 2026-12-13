@@ -31,7 +31,10 @@ class QdrantVectorStoreAdapter(VectorStoreProtocol):
         if self._client is None:
             if self._settings.location:
                 # In-memory or local storage path (useful for tests/dev)
-                self._client = AsyncQdrantClient(location=self._settings.location)
+                if self._settings.location == ":memory:":
+                    self._client = AsyncQdrantClient(location=":memory:")
+                else:
+                    self._client = AsyncQdrantClient(path=self._settings.location)
             else:
                 api_key = self._settings.api_key.get_secret_value() or None
                 self._client = AsyncQdrantClient(

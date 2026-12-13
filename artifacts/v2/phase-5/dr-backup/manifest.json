@@ -1,0 +1,22 @@
+{
+  "backup_id": "bak-3930d3a0-d14f-493b-aff4-60c3a23bbfe0",
+  "timestamp": "2026-12-13T06:03:18.231888+00:00",
+  "app_version": "v2.0.0-rc1",
+  "backup_duration_ms": 4794.8,
+  "components": {
+    "postgresql": {
+      "file": "artifacts\\v2\\phase-5\\dr-backup\\pg_dump.sql",
+      "bytes": 44505,
+      "sha256": "eb21066257d6fa5dc7b7ffa77b09c31518330e5eec7f766d7b9c3ef0e5c08fd3"
+    },
+    "qdrant": {
+      "file": "artifacts\\v2\\phase-5\\dr-backup\\qdrant_collection.json",
+      "bytes": 757,
+      "sha256": "307841ca33ac1047d49bbbed9f0954a74b1f241ecabc37939bd47f9bb48d0796"
+    },
+    "rustfs": {
+      "file": "artifacts\\v2\\phase-5\\dr-backup\\rustfs_objects.json",
+      "object_count": 1
+    }
+  }
+}

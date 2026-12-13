@@ -1,0 +1,606 @@
+{
+  "dataset_version": "financial_agentic_eval_v1",
+  "total_cases": 100,
+  "cases": [
+    {
+      "case_id": "ag-direct_fact-001",
+      "category": "direct_fact",
+      "query": "[direct_fact #1] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-002",
+      "category": "direct_fact",
+      "query": "[direct_fact #2] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-003",
+      "category": "direct_fact",
+      "query": "[direct_fact #3] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-004",
+      "category": "direct_fact",
+      "query": "[direct_fact #4] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-005",
+      "category": "direct_fact",
+      "query": "[direct_fact #5] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-006",
+      "category": "direct_fact",
+      "query": "[direct_fact #6] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-007",
+      "category": "direct_fact",
+      "query": "[direct_fact #7] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-008",
+      "category": "direct_fact",
+      "query": "[direct_fact #8] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-009",
+      "category": "direct_fact",
+      "query": "[direct_fact #9] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-010",
+      "category": "direct_fact",
+      "query": "[direct_fact #10] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-011",
+      "category": "direct_fact",
+      "query": "[direct_fact #11] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-012",
+      "category": "direct_fact",
+      "query": "[direct_fact #12] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-013",
+      "category": "direct_fact",
+      "query": "[direct_fact #13] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-014",
+      "category": "direct_fact",
+      "query": "[direct_fact #14] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-direct_fact-015",
+      "category": "direct_fact",
+      "query": "[direct_fact #15] What was ACME revenue in FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-016",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #1] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-017",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #2] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-018",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #3] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-019",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #4] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-020",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #5] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-021",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #6] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-022",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #7] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-023",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #8] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-024",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #9] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-025",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #10] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-026",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #11] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-027",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #12] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-028",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #13] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-029",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #14] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-query_decomposition-030",
+      "category": "query_decomposition",
+      "query": "[query_decomposition #15] Why did operating margin change despite revenue growth between FY2023 and FY2024?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-031",
+      "category": "multi_hop",
+      "query": "[multi_hop #1] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-032",
+      "category": "multi_hop",
+      "query": "[multi_hop #2] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-033",
+      "category": "multi_hop",
+      "query": "[multi_hop #3] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-034",
+      "category": "multi_hop",
+      "query": "[multi_hop #4] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-035",
+      "category": "multi_hop",
+      "query": "[multi_hop #5] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-036",
+      "category": "multi_hop",
+      "query": "[multi_hop #6] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-037",
+      "category": "multi_hop",
+      "query": "[multi_hop #7] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-038",
+      "category": "multi_hop",
+      "query": "[multi_hop #8] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-039",
+      "category": "multi_hop",
+      "query": "[multi_hop #9] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-040",
+      "category": "multi_hop",
+      "query": "[multi_hop #10] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-041",
+      "category": "multi_hop",
+      "query": "[multi_hop #11] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-042",
+      "category": "multi_hop",
+      "query": "[multi_hop #12] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-043",
+      "category": "multi_hop",
+      "query": "[multi_hop #13] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-044",
+      "category": "multi_hop",
+      "query": "[multi_hop #14] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_hop-045",
+      "category": "multi_hop",
+      "query": "[multi_hop #15] Compare Q1 2024 and Q2 2024 operating margin and cash levels.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-046",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #1] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-047",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #2] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-048",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #3] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-049",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #4] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-050",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #5] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-051",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #6] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-052",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #7] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-053",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #8] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-054",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #9] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-055",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #10] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-056",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #11] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-057",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #12] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-058",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #13] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-059",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #14] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-multi_period_calc-060",
+      "category": "multi_period_calc",
+      "query": "[multi_period_calc #15] Calculate revenue growth and CAGR between FY2022 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-061",
+      "category": "cross_company",
+      "query": "[cross_company #1] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-062",
+      "category": "cross_company",
+      "query": "[cross_company #2] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-063",
+      "category": "cross_company",
+      "query": "[cross_company #3] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-064",
+      "category": "cross_company",
+      "query": "[cross_company #4] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-065",
+      "category": "cross_company",
+      "query": "[cross_company #5] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-066",
+      "category": "cross_company",
+      "query": "[cross_company #6] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-067",
+      "category": "cross_company",
+      "query": "[cross_company #7] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-068",
+      "category": "cross_company",
+      "query": "[cross_company #8] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-069",
+      "category": "cross_company",
+      "query": "[cross_company #9] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_company-070",
+      "category": "cross_company",
+      "query": "[cross_company #10] Compare revenue growth of AAPL and MSFT between FY2023 and FY2024.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-071",
+      "category": "cross_modal",
+      "query": "[cross_modal #1] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-072",
+      "category": "cross_modal",
+      "query": "[cross_modal #2] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-073",
+      "category": "cross_modal",
+      "query": "[cross_modal #3] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-074",
+      "category": "cross_modal",
+      "query": "[cross_modal #4] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-075",
+      "category": "cross_modal",
+      "query": "[cross_modal #5] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-076",
+      "category": "cross_modal",
+      "query": "[cross_modal #6] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-077",
+      "category": "cross_modal",
+      "query": "[cross_modal #7] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-078",
+      "category": "cross_modal",
+      "query": "[cross_modal #8] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-079",
+      "category": "cross_modal",
+      "query": "[cross_modal #9] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-cross_modal-080",
+      "category": "cross_modal",
+      "query": "[cross_modal #10] Compare FY2024 revenue table and annual report bar chart trend.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-081",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #1] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-082",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #2] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-083",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #3] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-084",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #4] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-085",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #5] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-086",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #6] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-087",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #7] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-088",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #8] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-089",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #9] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-temporal_conflict-090",
+      "category": "temporal_conflict",
+      "query": "[temporal_conflict #10] Compare FY2024 revenue against Q1 2024 restated figures.",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-091",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #1] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-092",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #2] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-093",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #3] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-094",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #4] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-095",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #5] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-096",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #6] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-097",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #7] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-098",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #8] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-099",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #9] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    },
+    {
+      "case_id": "ag-insufficient_abstention-100",
+      "category": "insufficient_abstention",
+      "query": "[insufficient_abstention #10] What is the undisclosed Q4 2026 forecast?",
+      "execution_mode": "deterministic_fixture"
+    }
+  ]
+}

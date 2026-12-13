@@ -19,27 +19,27 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyles =
-    'inline-flex items-center justify-center font-medium rounded-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400 focus-visible:ring-offset-2 focus-visible:ring-offset-carbon-950 disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none select-none cursor-pointer';
+    'inline-flex items-center justify-center font-medium rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-obsidian-action focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian-bg disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none select-none cursor-pointer';
 
   const variantStyles = {
     primary:
-      'bg-lime-400 hover:bg-lime-300 text-carbon-950 font-semibold shadow-sm hover:shadow-glow-lime active:scale-[0.98] border border-lime-400',
+      'bg-obsidian-action hover:opacity-90 text-obsidian-action-text font-semibold border border-obsidian-action shadow-sm',
     lime:
-      'bg-lime-400/15 hover:bg-lime-400/25 text-lime-300 border border-lime-400/40 active:scale-[0.98]',
+      'bg-obsidian-elevated hover:bg-obsidian-hover text-obsidian-text border border-obsidian-border',
     purple:
-      'bg-purple-500/15 hover:bg-purple-500/25 text-purple-300 border border-purple-500/30 active:scale-[0.98]',
+      'bg-obsidian-elevated hover:bg-obsidian-hover text-obsidian-text border border-obsidian-border',
     emerald:
-      'bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/30 active:scale-[0.98]',
+      'bg-obsidian-surface-2 hover:bg-obsidian-hover text-obsidian-success border border-obsidian-border',
     cyan:
-      'bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-400 border border-cyan-500/30 active:scale-[0.98]',
+      'bg-obsidian-surface-2 hover:bg-obsidian-hover text-obsidian-text-secondary border border-obsidian-border',
     secondary:
-      'bg-carbon-800 hover:bg-carbon-700 text-carbon-100 border border-carbon-600 shadow-sm active:scale-[0.98]',
+      'bg-obsidian-surface-2 hover:bg-obsidian-hover text-obsidian-text border border-obsidian-border',
     danger:
-      'bg-rose-600 hover:bg-rose-500 text-white shadow-sm shadow-rose-950/80 active:scale-[0.98]',
+      'bg-red-600 hover:bg-red-500 text-white border border-red-600',
     outline:
-      'border border-carbon-600 hover:border-carbon-500 text-carbon-200 hover:bg-carbon-800 active:scale-[0.98]',
+      'border border-obsidian-border hover:bg-obsidian-hover text-obsidian-text-secondary hover:text-obsidian-text',
     ghost:
-      'text-carbon-400 hover:text-carbon-100 hover:bg-carbon-800/60 active:scale-[0.98]',
+      'text-obsidian-muted hover:text-obsidian-text hover:bg-obsidian-hover',
   };
 
   const sizeStyles = {

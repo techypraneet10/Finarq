@@ -87,3 +87,31 @@ logs/
 tmp/
 temp/
 scratch/
+
+# Runtime tenant storage & metadata
+data/storage/tenants/
+data/qdrant/
+data/postgres/
+data/rustfs/
+data/redis/
+
+# Frontend dependencies & build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Secrets, keys & Terraform state
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Backup bundles & archives
+*.bundle
+*.zip
+
+# Playwright traces & temporary test outputs
+artifacts/v2/phase-5/playwright-results/
+playwright-report/
+test-results/

@@ -18,6 +18,7 @@ ChunkId: TypeAlias = str
 JobId: TypeAlias = str
 BlockId: TypeAlias = str
 TableId: TypeAlias = str
+RegionId: TypeAlias = str
 QueryId: TypeAlias = str
 CitationId: TypeAlias = str
 
@@ -97,11 +98,40 @@ class BlockType(StrEnum):
 
     TEXT = "text"
     HEADING = "heading"
+    PARAGRAPH = "paragraph"
     TABLE = "table"
+    TABLE_CELL = "table_cell"
+    CHART = "chart"
+    FIGURE = "figure"
+    IMAGE = "image"
+    CAPTION = "caption"
     LIST = "list"
     FOOTNOTE = "footnote"
+    HEADER = "header"
+    FOOTER = "footer"
     HEADER_FOOTER = "header_footer"
     OTHER = "other"
+    UNKNOWN = "unknown"
+
+
+class ModalityType(StrEnum):
+    """Source modality of a document region or evidence item."""
+
+    TEXT = "text"
+    TABLE = "table"
+    CHART = "chart"
+    FIGURE = "figure"
+    IMAGE = "image"
+
+
+class ValueCertainty(StrEnum):
+    """Certainty classification for extracted financial values."""
+
+    EXACT = "exact"
+    ESTIMATED = "estimated"
+    MISSING = "missing"
+    NOT_APPLICABLE = "not_applicable"
+    UNCERTAIN = "uncertain"
 
 
 class ChunkType(StrEnum):

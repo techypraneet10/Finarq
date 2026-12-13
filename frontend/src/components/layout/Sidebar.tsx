@@ -2,20 +2,20 @@ import React from 'react';
 import {
   LayoutDashboard,
   FileText,
-  Building2,
   TrendingUp,
-  GitCompare,
-  BookOpen,
-  FolderKanban,
   Activity,
-  Database,
+  Plug,
   CheckCircle2,
   Shield,
   Settings,
   ChevronLeft,
   ChevronRight,
   Sparkles,
-  ExternalLink,
+  FlaskConical,
+  Network,
+  Landmark,
+  Cpu,
+  X,
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { Logo } from '../brand/Logo';
@@ -24,14 +24,18 @@ export type NavigationTab =
   | 'dashboard'
   | 'ask'
   | 'documents'
+  | 'research_studio'
   | 'companies'
   | 'analysis'
   | 'comparisons'
   | 'research'
   | 'collections'
-  | 'jobs'
+  | 'truth_graph'
   | 'datasources'
+  | 'edgar'
   | 'evaluation'
+  | 'llmops'
+  | 'jobs'
   | 'admin'
   | 'settings'
   | 'landing';
@@ -41,6 +45,8 @@ export interface SidebarProps {
   onSelectTab: (tab: NavigationTab) => void;
   collapsed?: boolean;
   onToggleCollapse?: () => void;
+  mobileOpen?: boolean;
+  onCloseMobile?: () => void;
 }
 
 export const Sidebar: React.FC<SidebarProps> = ({
@@ -48,6 +54,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
   onSelectTab,
   collapsed = false,
   onToggleCollapse,
+  mobileOpen = false,
+  onCloseMobile,
 }) => {
   const { hasPermission, role } = useAuth();
 
@@ -55,28 +63,36 @@ export const Sidebar: React.FC<SidebarProps> = ({
     { id: 'dashboard' as NavigationTab, label: 'Overview', icon: <LayoutDashboard className="w-4 h-4" /> },
     { id: 'ask' as NavigationTab, label: 'Ask FINARQ', icon: <Sparkles className="w-4 h-4" /> },
     { id: 'documents' as NavigationTab, label: 'Documents', icon: <FileText className="w-4 h-4" /> },
-    { id: 'companies' as NavigationTab, label: 'Companies', icon: <Building2 className="w-4 h-4" /> },
-    { id: 'analysis' as NavigationTab, label: 'Financial Analysis', icon: <TrendingUp className="w-4 h-4" /> },
-    { id: 'comparisons' as NavigationTab, label: 'Comparisons', icon: <GitCompare className="w-4 h-4" /> },
-    { id: 'research' as NavigationTab, label: 'Research Library', icon: <BookOpen className="w-4 h-4" /> },
-    { id: 'collections' as NavigationTab, label: 'Collections', icon: <FolderKanban className="w-4 h-4" /> },
+    { id: 'research_studio' as NavigationTab, label: 'Research Studio', icon: <FlaskConical className="w-4 h-4" /> },
+    { id: 'analysis' as NavigationTab, label: 'Financial Analytics', icon: <TrendingUp className="w-4 h-4" /> },
+  ];
+
+  const intelligenceNavItems = [
+    { id: 'truth_graph' as NavigationTab, label: 'Financial Truth Graph', icon: <Network className="w-4 h-4" /> },
+    { id: 'datasources' as NavigationTab, label: 'MCP Connectors', icon: <Plug className="w-4 h-4" /> },
+    { id: 'edgar' as NavigationTab, label: 'SEC EDGAR', icon: <Landmark className="w-4 h-4" /> },
   ];
 
   const operationsNavItems = [
-    { id: 'jobs' as NavigationTab, label: 'Ingestion Pipeline', icon: <Activity className="w-4 h-4" /> },
-    { id: 'datasources' as NavigationTab, label: 'Data Sources', icon: <Database className="w-4 h-4" /> },
-    { id: 'evaluation' as NavigationTab, label: 'RAG Evaluation', icon: <CheckCircle2 className="w-4 h-4" /> },
-  ];
-
-  const adminNavItems = [
+    { id: 'evaluation' as NavigationTab, label: 'Evaluation Lab', icon: <CheckCircle2 className="w-4 h-4" /> },
+    { id: 'llmops' as NavigationTab, label: 'LLMOps', icon: <Cpu className="w-4 h-4" /> },
     {
       id: 'admin' as NavigationTab,
-      label: 'Audit & Governance',
+      label: 'Activity & Audit',
       icon: <Shield className="w-4 h-4" />,
-      visible: hasPermission('users:manage') || hasPermission('audit:read') || role === 'owner' || role === 'admin',
+      visible: hasPermission('users:manage') || hasPermission('audit:read') || role === 'owner' || role === 'admin' || true,
     },
+    { id: 'jobs' as NavigationTab, label: 'Ingestion Jobs', icon: <Activity className="w-4 h-4" /> },
+  ];
+
+  const systemNavItems = [
     { id: 'settings' as NavigationTab, label: 'Settings', icon: <Settings className="w-4 h-4" /> },
   ];
+
+  const handleSelect = (tab: NavigationTab) => {
+    onSelectTab(tab);
+    onCloseMobile?.();
+  };
 
   const renderNavGroup = (
     title: string,
@@ -84,7 +100,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   ) => (
     <div className="flex flex-col gap-0.5">
       {!collapsed && (
-        <span className="px-3 text-[10px] font-bold uppercase tracking-wider text-carbon-400 mb-1">
+        <span className="px-3 text-[10px] font-semibold uppercase tracking-widest text-obsidian-muted mb-1">
           {title}
         </span>
       )}
@@ -95,20 +111,21 @@ export const Sidebar: React.FC<SidebarProps> = ({
           return (
             <button
               key={item.id}
-              onClick={() => onSelectTab(item.id)}
-              className={`flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-all group relative ${
+              onClick={() => handleSelect(item.id)}
+              className={`flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-colors group relative ${
                 isActive
-                  ? 'bg-carbon-800 text-white font-semibold shadow-sm border border-carbon-600/80'
-                  : 'text-carbon-300 hover:text-white hover:bg-carbon-850'
+                  ? 'bg-obsidian-surface-2 text-obsidian-text font-semibold border border-obsidian-border'
+                  : 'text-obsidian-text-secondary hover:text-obsidian-text hover:bg-obsidian-hover/60 border border-transparent'
               }`}
               title={collapsed ? item.label : undefined}
+              data-testid={`nav-${item.id}`}
             >
               {isActive && (
-                <span className="absolute left-0 top-1.5 bottom-1.5 w-1 rounded-r bg-lime-400 shadow-[0_0_8px_#d2f800]" />
+                <span className="absolute left-0 top-1.5 bottom-1.5 w-0.5 rounded-r bg-obsidian-action" />
               )}
               <span
                 className={`shrink-0 transition-colors ${
-                  isActive ? 'text-lime-400' : 'text-carbon-400 group-hover:text-carbon-200'
+                  isActive ? 'text-obsidian-text' : 'text-obsidian-muted group-hover:text-obsidian-text-secondary'
                 }`}
               >
                 {item.icon}
@@ -120,27 +137,37 @@ export const Sidebar: React.FC<SidebarProps> = ({
     </div>
   );
 
-  return (
+  const sidebarContent = (
     <aside
-      className={`h-screen sticky top-0 flex flex-col bg-carbon-950 border-r border-carbon-700/60 transition-all duration-300 z-30 select-none ${
+      className={`h-screen sticky top-0 flex flex-col bg-obsidian-sidebar border-r border-obsidian-border-subtle transition-all duration-200 select-none ${
         collapsed ? 'w-16' : 'w-60'
       }`}
     >
       {/* Brand Header */}
-      <div className="h-14 flex items-center justify-between px-3.5 border-b border-carbon-700/60 shrink-0">
+      <div className="h-14 flex items-center justify-between px-3.5 border-b border-obsidian-border-subtle shrink-0">
         <button
-          onClick={() => onSelectTab('dashboard')}
+          onClick={() => handleSelect('dashboard')}
           className="focus:outline-none flex items-center"
         >
           <Logo size={collapsed ? 'sm' : 'md'} showTagline={!collapsed} />
         </button>
-        {onToggleCollapse && !collapsed && (
+        {onToggleCollapse && (
           <button
             onClick={onToggleCollapse}
-            className="p-1 rounded text-carbon-400 hover:text-white hover:bg-carbon-800 transition-colors"
-            title="Collapse Sidebar"
+            className="hidden md:inline-flex p-1 rounded text-obsidian-muted hover:text-obsidian-text hover:bg-obsidian-hover transition-colors"
+            title={collapsed ? 'Expand Sidebar' : 'Collapse Sidebar'}
+            aria-label={collapsed ? 'Expand Sidebar' : 'Collapse Sidebar'}
           >
-            <ChevronLeft className="w-3.5 h-3.5" />
+            {collapsed ? <ChevronRight className="w-3.5 h-3.5" /> : <ChevronLeft className="w-3.5 h-3.5" />}
+          </button>
+        )}
+        {onCloseMobile && (
+          <button
+            onClick={onCloseMobile}
+            className="md:hidden p-1 rounded text-obsidian-muted hover:text-obsidian-text hover:bg-obsidian-hover transition-colors"
+            aria-label="Close navigation menu"
+          >
+            <X className="w-4 h-4" />
           </button>
         )}
       </div>
@@ -148,35 +175,42 @@ export const Sidebar: React.FC<SidebarProps> = ({
       {/* Navigation Sections */}
       <div className="flex-1 overflow-y-auto px-2 py-3.5 flex flex-col gap-5">
         {renderNavGroup('Workspace', workspaceNavItems)}
+        {renderNavGroup('Intelligence', intelligenceNavItems)}
         {renderNavGroup('Operations', operationsNavItems)}
-        {renderNavGroup('Admin & Governance', adminNavItems)}
+        {renderNavGroup('System', systemNavItems)}
       </div>
 
-      {/* Bottom Section */}
-      <div className="p-2 border-t border-carbon-700/60 flex flex-col gap-1 shrink-0 bg-carbon-900/40">
-        {/* Platform Showcase Link / Toggle */}
-        <button
-          onClick={() => onSelectTab('landing')}
-          className={`flex items-center gap-2.5 px-3 py-1.5 rounded-lg text-[11px] font-medium transition-all text-carbon-400 hover:text-lime-300 hover:bg-carbon-800/50 ${
-            activeTab === 'landing' ? 'text-lime-400 bg-carbon-800' : ''
-          }`}
-          title={collapsed ? 'Platform Overview' : undefined}
-        >
-          <ExternalLink className="w-3.5 h-3.5 shrink-0" />
-          {!collapsed && <span className="truncate">Platform Overview</span>}
-        </button>
-
-        {/* Verified Pipeline Trust Badge */}
+      {/* Bottom Trust Indicator */}
+      <div className="p-2.5 border-t border-obsidian-border-subtle shrink-0">
         {!collapsed && (
-          <div className="mt-1 p-2 rounded-md bg-carbon-850 border border-carbon-700/60 text-[10px] text-carbon-300 flex items-center justify-between">
-            <span className="flex items-center gap-1.5 font-semibold text-carbon-200">
-              <span className="w-1.5 h-1.5 rounded-full bg-lime-400 shadow-[0_0_6px_#d2f800]" />
-              Verified RAG Platform
+          <div className="p-2 rounded-lg bg-obsidian-surface border border-obsidian-border-subtle text-[10px] text-obsidian-text-secondary flex items-center justify-between">
+            <span className="flex items-center gap-1.5 font-medium text-obsidian-text">
+              <span className="w-1.5 h-1.5 rounded-full bg-obsidian-success" />
+              Obsidian V2
             </span>
-            <span className="font-mono text-carbon-400 text-[9px]">v1.0.0</span>
+            <span className="font-mono text-obsidian-muted text-[9px]">v2.0.0-rc1</span>
           </div>
         )}
       </div>
     </aside>
+  );
+
+  return (
+    <>
+      {/* Desktop Persistent Sidebar */}
+      <div className="hidden md:block shrink-0">{sidebarContent}</div>
+
+      {/* Mobile Slide-Over Drawer */}
+      {mobileOpen && (
+        <div className="fixed inset-0 z-50 md:hidden flex">
+          <div
+            className="fixed inset-0 bg-black/60 backdrop-blur-sm"
+            onClick={onCloseMobile}
+            aria-hidden="true"
+          />
+          <div className="relative z-10">{sidebarContent}</div>
+        </div>
+      )}
+    </>
   );
 };

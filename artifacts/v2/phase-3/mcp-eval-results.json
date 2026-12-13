@@ -1,0 +1,7 @@
+{
+  "dataset_version": "financial_mcp_eval_v1",
+  "total_cases": 80,
+  "passed_cases": 80,
+  "unauthorized_executions": 0,
+  "execution_mode": "deterministic_fixture_plus_gateway"
+}

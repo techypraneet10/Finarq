@@ -1,0 +1,12 @@
+{
+  "dataset_version": "financial_rag_eval_v1",
+  "dataset_sha256": "C4FF90523B791B883E3F0606491BBD0183D96731C4D0E91E31BF5958E463EA39",
+  "evaluation_run_id": "eval-run-de9dd601-ce5c-4542-91b3-2cbb934d4734",
+  "execution_mode": "deterministic_fixture",
+  "total_cases": 25,
+  "successful_cases": 25,
+  "historical_composite_score": 0.972,
+  "reproduced_composite_score": 0.972,
+  "difference": 0.0,
+  "regressions_detected": 0
+}

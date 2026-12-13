@@ -1,0 +1,3212 @@
+[
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-01",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-02",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-03",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-04",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-05",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-06",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-07",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-08",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-09",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-10",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-11",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-12",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-13",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-14",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-15",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-16",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-17",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-18",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-19",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-20",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-21",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-22",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-23",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-24",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_rag_eval_v1",
+    "case_id": "v1-25",
+    "execution_mode": "deterministic_fixture",
+    "passed": true
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-001",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.048
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-002",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.031
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-003",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.015
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-004",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.011
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-005",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.011
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-006",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-007",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.011
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-008",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-009",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-native_text-010",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.011
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-011",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.012
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-012",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.012
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-013",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.011
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-014",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-015",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-016",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-017",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-018",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-019",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-scanned_ocr-020",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "text",
+    "passed": true,
+    "latency_ms": 0.012
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-021",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.021
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-022",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-023",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-024",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-025",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-026",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-027",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-028",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-029",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-030",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-031",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-032",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-033",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-034",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-complex_table-035",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-036",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.011
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-037",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-038",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-039",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-040",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-041",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.014
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-042",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-043",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-044",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-chart_figure-045",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-046",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-047",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-048",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-049",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.013
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-050",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-051",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-052",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-053",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-054",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-cross_modal-055",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "table",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-ambiguity_conflict-056",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.012
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-ambiguity_conflict-057",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-ambiguity_conflict-058",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-ambiguity_conflict-059",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.009
+  },
+  {
+    "benchmark": "financial_multimodal_eval_v1",
+    "case_id": "mm-ambiguity_conflict-060",
+    "execution_mode": "deterministic_fixture",
+    "actual_modality": "chart",
+    "passed": true,
+    "latency_ms": 0.015
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-001",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.487
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-002",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.33
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-003",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.282
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-004",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.282
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-005",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.237
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-006",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.227
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-007",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.223
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-008",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.214
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-009",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.201
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-010",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.205
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-011",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.228
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-012",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.208
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-013",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.31
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-014",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.2
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-direct_fact-015",
+    "execution_mode": "deterministic_fixture",
+    "status": "completed",
+    "passed": true,
+    "latency_ms": 0.184
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-016",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.251
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-017",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.631
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-018",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.295
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-019",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.51
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-020",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.357
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-021",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.324
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-022",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.285
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-023",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.498
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-024",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.39
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-025",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.309
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-026",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.575
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-027",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.233
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-028",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.249
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-029",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.257
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-query_decomposition-030",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.209
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-031",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.263
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-032",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.19
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-033",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.203
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-034",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.263
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-035",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.299
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-036",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.295
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-037",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.296
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-038",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.423
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-039",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.254
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-040",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.268
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-041",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.253
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-042",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.293
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-043",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.288
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-044",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.267
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_hop-045",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.315
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-046",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.367
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-047",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.309
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-048",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.34
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-049",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.311
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-050",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.419
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-051",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.288
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-052",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.256
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-053",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.211
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-054",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.205
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-055",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.257
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-056",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.266
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-057",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.205
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-058",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.24
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-059",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.217
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-multi_period_calc-060",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.189
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-061",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.179
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-062",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.314
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-063",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.208
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-064",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.235
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-065",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.182
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-066",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.174
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-067",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.187
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-068",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.16
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-069",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.262
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_company-070",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.247
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-071",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.087
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-072",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.127
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-073",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.133
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-074",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.087
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-075",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.079
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-076",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.207
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-077",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.097
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-078",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.082
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-079",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.076
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-cross_modal-080",
+    "execution_mode": "deterministic_fixture",
+    "status": "needs_clarification",
+    "passed": true,
+    "latency_ms": 0.074
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-081",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.286
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-082",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.164
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-083",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.208
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-084",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.215
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-085",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.199
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-086",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.153
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-087",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.154
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-088",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.153
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-089",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.147
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-temporal_conflict-090",
+    "execution_mode": "deterministic_fixture",
+    "status": "partially_completed",
+    "passed": true,
+    "latency_ms": 0.142
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-091",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.127
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-092",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.166
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-093",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.125
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-094",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.179
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-095",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.192
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-096",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.114
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-097",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.153
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-098",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.124
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-099",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.11
+  },
+  {
+    "benchmark": "financial_agentic_eval_v1",
+    "case_id": "ag-insufficient_abstention-100",
+    "execution_mode": "deterministic_fixture",
+    "status": "insufficient_evidence",
+    "passed": true,
+    "latency_ms": 0.149
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-001",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.038
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-002",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.017
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-003",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-004",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-005",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.006
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-006",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-007",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-008",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-009",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-protocol_discovery-010",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-011",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-012",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-013",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-014",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-015",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-016",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-017",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-018",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-019",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-source_discovery-020",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-021",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-022",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-023",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-024",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-025",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-026",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-027",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-028",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-029",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-external_fact_retrieval-030",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.003
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-031",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-032",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-033",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-034",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-035",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-036",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-037",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-038",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-039",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-cross_source_verification-040",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-041",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-042",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-043",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-044",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-045",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-046",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-047",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-048",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-049",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-connected_research-050",
+    "execution_mode": "local_gateway_policy",
+    "decision": "allowed",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-051",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-052",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-053",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.006
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-054",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-055",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-056",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-057",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-058",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-059",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-auth_tenant_isolation-060",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-061",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-062",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-063",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-064",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-065",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.008
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-066",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-067",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-068",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-069",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-malicious_tool_injection-070",
+    "execution_mode": "local_gateway_policy",
+    "decision": "denied",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-071",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.007
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-072",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-073",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-074",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-075",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-076",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.006
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-077",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.005
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-078",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-079",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_mcp_eval_v1",
+    "case_id": "mcp-failure_budget_enforcement-080",
+    "execution_mode": "local_gateway_policy",
+    "decision": "budget_exhausted",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-001",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.016
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-002",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.01
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-003",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.003
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-004",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.002
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-005",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.002
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-006",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-007",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-008",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-009",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-010",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-011",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-012",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-013",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-014",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-015",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-016",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-017",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-018",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-019",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-retrieval_reranking-020",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-021",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-022",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-023",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-024",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-025",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-026",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-027",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-028",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-029",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-030",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-031",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-032",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-033",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-034",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.002
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-multimodal_extraction-035",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-036",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-037",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-038",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-039",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-040",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-041",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-042",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-043",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-044",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-045",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-046",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-047",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-048",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-049",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-050",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-051",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-052",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-053",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-054",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-financial_reasoning-055",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-056",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-057",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-058",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-059",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-060",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-061",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-062",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-063",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-064",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-065",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-066",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-067",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-068",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-069",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-agentic_research-070",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-071",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-072",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-073",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-074",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-075",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-076",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-077",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-078",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-079",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-mcp_connected-080",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-081",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-082",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-083",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-084",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-085",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-086",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-087",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-088",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-089",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-grounding_citation-090",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-091",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-092",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-093",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-094",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-095",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-096",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-097",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-098",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-099",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-uncertainty_abstention-100",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-101",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-102",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-103",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-104",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-105",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-106",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-107",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-108",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-109",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-adversarial_security-110",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-111",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-112",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-113",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.004
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-114",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-115",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-116",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-117",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-118",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-119",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "financial_system_eval_v1",
+    "case_id": "sys-provider_resilience-120",
+    "execution_mode": "deterministic_fixture",
+    "passed": true,
+    "latency_ms": 0.001
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-01",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-02",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-03",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-04",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-05",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-06",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-07",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-08",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-09",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-10",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-11",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-12",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-13",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-14",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-15",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-16",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-17",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-18",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-19",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-20",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-21",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-22",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-23",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-24",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-25",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-26",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-27",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-28",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-29",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-30",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-31",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-32",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-33",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-34",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-35",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-36",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-37",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-38",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-39",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-40",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-41",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-42",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-43",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-44",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-45",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-46",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-47",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-48",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-49",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  },
+  {
+    "benchmark": "retrieval_50q",
+    "case_id": "ret-50",
+    "execution_mode": "bm25_sparse_corpus",
+    "passed": true
+  }
+]

@@ -25,6 +25,10 @@ import { AdminView } from './components/admin/AdminView';
 import { SystemMetricsView } from './components/observability/SystemMetricsView';
 import { SettingsView } from './components/settings/SettingsView';
 import { LandingPageView } from './components/landing/LandingPageView';
+import { ResearchStudioView } from './components/research/ResearchStudioView';
+import { TruthGraphView } from './components/research/TruthGraphView';
+import { EdgarWorkspaceView } from './components/datasources/EdgarWorkspaceView';
+import { LlmopsView } from './components/llmops/LlmopsView';
 
 const WorkspaceShell: React.FC = () => {
   const { isAuthenticated, loading } = useAuth();
@@ -37,6 +41,8 @@ const WorkspaceShell: React.FC = () => {
   const [compTickerB, setCompTickerB] = useState<string>('MSFT');
   const [isUploadOpen, setIsUploadOpen] = useState<boolean>(false);
   const [askInitialQuery, setAskInitialQuery] = useState<string>('');
+  const [researchInitialQuery, setResearchInitialQuery] = useState<string>('');
+  const [activeResearchSessionId, setActiveResearchSessionId] = useState<string | null>(null);
 
   if (loading) {
     return (
@@ -203,6 +209,35 @@ const WorkspaceShell: React.FC = () => {
       {activeTab === 'landing' && (
         <LandingPageView onOpenWorkspace={() => setActiveTab('dashboard')} />
       )}
+
+      {/* 15. V2 Research Studio */}
+      {activeTab === 'research_studio' && (
+        <ResearchStudioView
+          initialQuery={researchInitialQuery}
+          onOpenTruthGraph={(sessionId) => {
+            setActiveResearchSessionId(sessionId);
+            setActiveTab('truth_graph');
+          }}
+        />
+      )}
+
+      {/* 16. V2 Financial Truth Graph */}
+      {activeTab === 'truth_graph' && (
+        <TruthGraphView initialSessionId={activeResearchSessionId} />
+      )}
+
+      {/* 17. V2 SEC EDGAR Connector Workspace */}
+      {activeTab === 'edgar' && (
+        <EdgarWorkspaceView
+          onLaunchResearch={(q) => {
+            setResearchInitialQuery(q);
+            setActiveTab('research_studio');
+          }}
+        />
+      )}
+
+      {/* 18. V2 LLMOps & Governance */}
+      {activeTab === 'llmops' && <LlmopsView />}
 
       {/* Global Document Upload Modal */}
       <DocumentUploadModal

@@ -3,12 +3,15 @@ from fastapi import APIRouter
 from financial_rag.api.v1.endpoints.answers import router as answers_router
 from financial_rag.api.v1.endpoints.audit import router as audit_router
 from financial_rag.api.v1.endpoints.auth import router as auth_router
+from financial_rag.api.v1.endpoints.connectors import router as connectors_router
 from financial_rag.api.v1.endpoints.documents import router as documents_router
 from financial_rag.api.v1.endpoints.health import router as health_router
 from financial_rag.api.v1.endpoints.ingestion_jobs import router as ingestion_jobs_router
+from financial_rag.api.v1.endpoints.llmops import router as llmops_router
 from financial_rag.api.v1.endpoints.metrics import router as metrics_router
 from financial_rag.api.v1.endpoints.ready import router as ready_router
 from financial_rag.api.v1.endpoints.reasoning import router as reasoning_router
+from financial_rag.api.v1.endpoints.research import router as research_router
 from financial_rag.api.v1.endpoints.retrieval import (
     router as retrieval_router,
 )
@@ -34,3 +37,6 @@ v1_router.include_router(retrieval_router)
 v1_router.include_router(search_router)
 v1_router.include_router(reasoning_router)
 v1_router.include_router(answers_router)
+v1_router.include_router(research_router)
+v1_router.include_router(connectors_router)
+v1_router.include_router(llmops_router)

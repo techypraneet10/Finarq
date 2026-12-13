@@ -5,6 +5,7 @@ import hashlib
 import json
 import time
 
+from financial_rag.application.multimodal.query_router import classify_query_modality
 from financial_rag.config.settings import RetrievalSettings, get_settings
 from financial_rag.domain.entities.retrieval import (
     EvidenceSet,
@@ -110,6 +111,14 @@ class RetrievalService(RetrievalServiceProtocol):
                 )
             timing_ms["query_analysis"] = (time.perf_counter() - t0) * 1000.0
             execution_stages.append("query_analysis")
+            modality_plan = classify_query_modality(raw_query)
+            execution_stages.append(f"modality_route:{modality_plan.primary_modality.value}")
+            if hasattr(retrieval_query, "metadata") and isinstance(retrieval_query.metadata, dict):
+                retrieval_query.metadata["modality_plan"] = {
+                    "primary_modality": modality_plan.primary_modality.value,
+                    "target_modalities": [m.value for m in modality_plan.target_modalities],
+                    "is_cross_modal": modality_plan.is_cross_modal,
+                }
 
             # 2. Parallel Dense and Sparse Retrieval Stage
             t_search_start = time.perf_counter()

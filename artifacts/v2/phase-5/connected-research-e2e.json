@@ -1,0 +1,12 @@
+{
+  "session_id": "res-6ff6d045-4b2f-4926-b7bd-369ffbb19721",
+  "status": "completed",
+  "sec_cik": "0000320193",
+  "filings_retrieved": 2,
+  "deterministic_calc": {
+    "result": "2.0220",
+    "unit": "%",
+    "status": "verified"
+  },
+  "truth_graph_nodes": 2
+}

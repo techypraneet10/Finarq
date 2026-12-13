@@ -1,13 +1,13 @@
 {
   "baseline_id": "base-financial_rag_eval_v1",
-  "run_id": "eval-run-67601488-4fc2-4b58-98c3-676dda070e5c",
+  "run_id": "eval-run-9b520f38-21f8-47a8-9233-210f0d9ee176",
   "dataset_version": "financial_rag_eval_v1",
   "prompt_version": "FINANCIAL_ANSWER_PROMPT_V1",
   "model_name": "fake-model",
   "approved_by": "ci-engineer",
-  "created_at": "2026-09-23T02:57:05.094417+00:00",
+  "created_at": "2026-12-13T07:01:26.093353+00:00",
   "scorecard": {
-    "evaluation_run_id": "eval-run-67601488-4fc2-4b58-98c3-676dda070e5c",
+    "evaluation_run_id": "eval-run-9b520f38-21f8-47a8-9233-210f0d9ee176",
     "dataset_version": "financial_rag_eval_v1",
     "total_cases": 25,
     "successful_cases": 25,
@@ -29,7 +29,7 @@
       "ndcg_at_5": 0.88,
       "ndcg_at_10": 0.88,
       "strategy": "hybrid",
-      "mean_latency_ms": 0.11578000849112868
+      "mean_latency_ms": 0.08383199921809137
     },
     "evidence": {
       "evidence_recall": 0.96,
@@ -80,11 +80,11 @@
       "safe_handling_rate": 1.0
     },
     "latency": {
-      "p50_ms": 0.1427999814040959,
-      "p90_ms": 0.1878999755717814,
-      "p95_ms": 0.26530004106462,
-      "p99_ms": 0.4434000002220273,
-      "mean_total_ms": 0.142752006649971,
+      "p50_ms": 0.112900001113303,
+      "p90_ms": 0.13949999993201345,
+      "p95_ms": 0.21319999359548092,
+      "p99_ms": 0.24369999300688505,
+      "mean_total_ms": 0.11304000043310225,
       "stage_breakdowns_ms": {}
     },
     "cost": {
@@ -96,7 +96,7 @@
     },
     "failures": [],
     "composite_score": 0.972,
-    "created_at": "2026-09-23 02:57:05.094417+00:00",
+    "created_at": "2026-12-13 07:01:26.092817+00:00",
     "metadata": {
       "suite": "all",
       "model_name": "fake-model"

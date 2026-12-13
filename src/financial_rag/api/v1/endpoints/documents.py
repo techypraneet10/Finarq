@@ -632,3 +632,152 @@ async def download_version_file(
         media_type="application/pdf",
         headers={"Content-Disposition": f'inline; filename="version_{version_id}.pdf"'},
     )
+
+
+@router.get(
+    "/{document_id}/regions",
+    summary="Inspect multimodal layout regions and detected charts for a document",
+)
+async def get_document_regions(
+    document_id: str,
+    service: IngestionServiceDep,
+    page_number: Annotated[int | None, Query(ge=1, description="Optional 1-based page filter")] = None,
+    principal: PrincipalContext = Depends(require_permission(Permission.DOCUMENTS_READ)),
+) -> dict[str, Any]:
+    """Return tenant-scoped multimodal regions and chart metadata."""
+    import fitz
+
+    from financial_rag.application.multimodal.chart_extractor import ChartExtractor
+    from financial_rag.infrastructure.layout import PyMuPDFLayoutAnalyzer
+
+    doc = await service.get_document(document_id, tenant_id=principal.tenant_id)
+    if not doc:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Document with ID '{document_id}' not found.",
+        )
+    binary = await service.get_document_binary(document_id, tenant_id=principal.tenant_id)
+    if not binary:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"File binary for document '{document_id}' not found.",
+        )
+
+    analyzer = PyMuPDFLayoutAnalyzer()
+    chart_extractor = ChartExtractor()
+    pdf_doc = fitz.open(stream=binary, filetype="pdf")
+    try:
+        total_pages = len(pdf_doc)
+        target_pages = [page_number] if page_number else list(range(1, total_pages + 1))
+        if page_number and page_number > total_pages:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail=f"Page {page_number} out of range (1..{total_pages}).",
+            )
+    finally:
+        pdf_doc.close()
+
+    all_regions: list[dict[str, Any]] = []
+    all_charts: list[dict[str, Any]] = []
+    version_id = str(getattr(doc, "current_version_id", None) or "v1")
+    for pno in target_pages:
+        regions = analyzer.analyze_page(
+            pdf_bytes=binary,
+            page_number=pno,
+            tenant_id=principal.tenant_id,
+            document_id=document_id,
+            version_id=version_id,
+        )
+        charts = chart_extractor.extract_charts_from_regions(
+            pdf_bytes=binary,
+            regions=regions,
+            page_number=pno,
+            document_id=document_id,
+            version_id=version_id,
+        )
+        all_regions.extend(
+            {
+                "region_id": r.region_id,
+                "page_number": r.page_number,
+                "block_type": r.block_type.value,
+                "modality": r.modality.value,
+                "reading_order": r.reading_order,
+                "confidence": r.confidence,
+                "content": r.normalized_content,
+                "bounding_box": {
+                    "x0": r.bounding_box.x0,
+                    "y0": r.bounding_box.y0,
+                    "x1": r.bounding_box.x1,
+                    "y1": r.bounding_box.y1,
+                    "page_width": r.bounding_box.page_width,
+                    "page_height": r.bounding_box.page_height,
+                },
+            }
+            for r in regions
+        )
+        all_charts.extend(
+            {
+                "chart_id": c.chart_id,
+                "region_id": c.region_id,
+                "page_number": c.page_number,
+                "chart_type": c.chart_type,
+                "title": c.title,
+                "caption": c.caption,
+                "uncertainty_reason": c.uncertainty_reason,
+            }
+            for c in charts
+        )
+
+    return {
+        "document_id": document_id,
+        "tenant_id": principal.tenant_id,
+        "regions": all_regions,
+        "charts": all_charts,
+    }
+
+
+@router.get(
+    "/{document_id}/pages/{page_number}/image",
+    summary="Render an authorized document page as PNG",
+)
+async def get_document_page_image(
+    document_id: str,
+    page_number: int,
+    service: IngestionServiceDep,
+    dpi: Annotated[int, Query(ge=72, le=300, description="Render DPI (72-300)")] = 150,
+    principal: PrincipalContext = Depends(require_permission(Permission.DOCUMENTS_READ)),
+) -> Response:
+    """Render a tenant-authorized PDF page to PNG bytes."""
+    import fitz
+
+    if page_number < 1:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Page number must be >= 1.",
+        )
+    doc = await service.get_document(document_id, tenant_id=principal.tenant_id)
+    if not doc:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Document with ID '{document_id}' not found.",
+        )
+    binary = await service.get_document_binary(document_id, tenant_id=principal.tenant_id)
+    if not binary:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"File binary for document '{document_id}' not found.",
+        )
+
+    pdf_doc = fitz.open(stream=binary, filetype="pdf")
+    try:
+        if page_number > len(pdf_doc):
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail=f"Page {page_number} out of range (1..{len(pdf_doc)}).",
+            )
+        pix = pdf_doc[page_number - 1].get_pixmap(dpi=dpi)
+        png_bytes = bytes(pix.tobytes("png"))
+    finally:
+        pdf_doc.close()
+
+    return Response(content=png_bytes, media_type="image/png")

@@ -1,0 +1,28 @@
+{
+  "cik_lookup": {
+    "ticker": "AAPL",
+    "cik": "0000320193",
+    "title": "Apple Inc.",
+    "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+  },
+  "recent_filings": [
+    {
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "form": "10-K",
+      "accession_number": "0000320193-26-000026",
+      "filing_date": "2026-11-03",
+      "primary_document": "aapl-20260926.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+      "cik": "0000320193",
+      "entity_name": "Apple Inc.",
+      "form": "10-Q",
+      "accession_number": "0000320193-26-000020",
+      "filing_date": "2026-07-31",
+      "primary_document": "aapl-20260627.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+    }
+  ]
+}

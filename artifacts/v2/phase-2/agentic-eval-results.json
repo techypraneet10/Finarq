@@ -1,0 +1,9 @@
+{
+  "dataset_version": "financial_agentic_eval_v1",
+  "total_cases": 100,
+  "execution_mode": "deterministic_fixture",
+  "valid_plans": 100,
+  "budget_compliant": 100,
+  "abstention_correct": "10/10",
+  "avg_latency_ms": 0.117
+}

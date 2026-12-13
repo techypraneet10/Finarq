@@ -26,6 +26,7 @@ class S3StorageAdapter(ObjectStorageProtocol):
                 import boto3
                 from botocore.config import Config
 
+                s3_cfg = {"addressing_style": "path"} if self._endpoint_url else None
                 self._client = boto3.client(
                     "s3",
                     endpoint_url=self._endpoint_url,
@@ -33,7 +34,7 @@ class S3StorageAdapter(ObjectStorageProtocol):
                     aws_secret_access_key=self._settings.secret_key.get_secret_value(),
                     region_name=self._settings.region,
                     use_ssl=self._settings.use_ssl,
-                    config=Config(signature_version="s3v4"),
+                    config=Config(signature_version="s3v4", s3=s3_cfg),
                 )
             except ImportError as ex:
                 raise StorageError(
